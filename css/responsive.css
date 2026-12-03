@@ -1,0 +1,194 @@
+/* ==========================================================================
+   RAWAN FARGHALY | UI/UX DESIGNER PORTFOLIO
+   Responsive Design Rules (Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+/* Large Tablets & Small Laptops (<= 1140px) */
+@media (max-width: 1140px) {
+  .nav-hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: var(--nav-height);
+    inset-inline: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 1.25rem clamp(1.25rem, 4vw, 2.25rem) 1.75rem;
+    background-color: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--color-border-pink);
+    box-shadow: var(--shadow-card);
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.35s var(--ease-out), opacity 0.3s ease, visibility 0.3s ease;
+    max-height: calc(100vh - var(--nav-height));
+    overflow-y: auto;
+  }
+
+  .nav-menu.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 0.7rem 0.5rem;
+    font-size: 0.98rem;
+    border-bottom: 1px solid rgba(37, 35, 38, 0.05);
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .nav-hamburger.is-active .hamburger-line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav-hamburger.is-active .hamburger-line:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-hamburger.is-active .hamburger-line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-categories {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Tablets (<= 960px) */
+@media (max-width: 960px) {
+  .hero-grid,
+  .about-grid,
+  .education-layout,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    order: -1;
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-tagline {
+    margin-inline: auto;
+  }
+
+  .hero-role-row,
+  .hero-cta-group,
+  .hero-pillars {
+    justify-content: center;
+  }
+
+  .experience-grid,
+  .pricing-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-categories {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile Devices (<= 640px) */
+@media (max-width: 640px) {
+  :root {
+    --nav-height: 70px;
+  }
+
+  .logo-text {
+    font-size: 1rem;
+  }
+
+  .btn-nav-cv span {
+    display: none;
+  }
+
+  .btn-nav-cv {
+    padding: 0.45rem 0.65rem;
+  }
+
+  .hero-3d-stage {
+    width: min(100%, 320px);
+  }
+
+  .float-card-top {
+    top: 12px;
+    inset-inline-start: -8px;
+    padding: 0.55rem 0.75rem;
+  }
+
+  .float-card-bottom {
+    bottom: 14px;
+    inset-inline-end: -8px;
+    padding: 0.55rem 0.75rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .training-cards-grid,
+  .services-grid,
+  .form-row,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-corner-badge {
+    position: static;
+    margin-top: 1rem;
+    text-align: center;
+  }
+
+  .project-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toast {
+    inset-inline: 16px;
+    max-width: none;
+  }
+}
+
+/* Touch Device Ergonomics */
+@media (hover: none) and (pointer: coarse) {
+  .btn,
+  .nav-link,
+  .carousel-btn {
+    min-height: 44px;
+  }
+
+  .project-card:hover,
+  .service-card:hover,
+  .exp-card:hover,
+  .pricing-card:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,7 @@
+Place Rawan Farghaly's real CV PDF in this folder and name it:
+Rawan-Farghaly-CV.pdf
+
+Full expected path:
+assets/cv/Rawan-Farghaly-CV.pdf
+
+Once added, the "Download CV" button in the navigation bar will download the PDF directly.

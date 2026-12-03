@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 580" width="480" height="580" role="img" aria-labelledby="heroPlaceholderTitle heroPlaceholderDesc">
+  <title id="heroPlaceholderTitle">Rawan Farghaly Portrait Placeholder</title>
+  <desc id="heroPlaceholderDesc">Replaceable editorial portrait placeholder frame for Rawan Farghaly, UI/UX Designer</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0F2"/>
+      <stop offset="55%" stop-color="#FFD6DC"/>
+      <stop offset="100%" stop-color="#FCE4E8"/>
+    </linearGradient>
+    <linearGradient id="archGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FCE4E8" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="580" rx="36" fill="url(#bgGrad)"/>
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#252326" stroke-opacity="0.06" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="580"/>
+    <line x1="240" y1="0" x2="240" y2="580"/>
+    <line x1="400" y1="0" x2="400" y2="580"/>
+    <line x1="0" y1="145" x2="480" y2="145"/>
+    <line x1="0" y1="290" x2="480" y2="290"/>
+    <line x1="0" y1="435" x2="480" y2="435"/>
+  </g>
+
+  <!-- Inner arch frame -->
+  <path d="M90 540 L90 210 C90 127 157 60 240 60 C323 60 390 127 390 210 L390 540 Z" fill="url(#archGrad)" stroke="#E99BAA" stroke-width="1.5"/>
+
+  <!-- Abstract editorial silhouette -->
+  <circle cx="240" cy="222" r="56" fill="#252326" fill-opacity="0.1"/>
+  <circle cx="240" cy="222" r="44" fill="#E99BAA" fill-opacity="0.35"/>
+  <path d="M142 465 C142 385 186 330 240 330 C294 330 338 385 338 465 Z" fill="#252326" fill-opacity="0.09"/>
+  <path d="M162 465 C162 396 196 350 240 350 C284 350 318 396 318 465 Z" fill="#E99BAA" fill-opacity="0.28"/>
+
+  <!-- UI/UX Designer framing markers -->
+  <g stroke="#252326" stroke-width="1.5" stroke-opacity="0.45" fill="none">
+    <rect x="74" y="44" width="10" height="10" fill="#FFFFFF"/>
+    <rect x="396" y="44" width="10" height="10" fill="#FFFFFF"/>
+    <rect x="74" y="535" width="10" height="10" fill="#FFFFFF"/>
+    <rect x="396" y="535" width="10" height="10" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Placeholder badge -->
+  <rect x="120" y="476" width="240" height="52" rx="26" fill="#252326"/>
+  <text x="240" y="500" text-anchor="middle" font-family="'Poppins', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#FFD6DC">PHOTO PLACEHOLDER</text>
+  <text x="240" y="517" text-anchor="middle" font-family="'Poppins', Arial, sans-serif" font-size="10.5" fill="#FFFFFF" fill-opacity="0.78">Replace with personal portrait</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 520" width="460" height="520" role="img" aria-labelledby="aboutPlaceholderTitle">
+  <title id="aboutPlaceholderTitle">About Section Studio Portrait Placeholder</title>
+  <defs>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252326"/>
+      <stop offset="100%" stop-color="#363138"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="460" height="520" rx="28" fill="url(#aboutBg)"/>
+  <circle cx="385" cy="85" r="95" fill="#FFD6DC" fill-opacity="0.12"/>
+  <circle cx="75" cy="435" r="110" fill="#E99BAA" fill-opacity="0.14"/>
+
+  <!-- Wireframe card motif -->
+  <rect x="44" y="48" width="372" height="424" rx="20" fill="none" stroke="#FFD6DC" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- Monogram + silhouette -->
+  <circle cx="230" cy="200" r="68" fill="#FFD6DC" fill-opacity="0.14" stroke="#FFD6DC" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="230" y="216" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="44" font-weight="700" fill="#FFD6DC">RF</text>
+
+  <rect x="115" y="302" width="230" height="12" rx="6" fill="#FFD6DC" fill-opacity="0.35"/>
+  <rect x="145" y="328" width="170" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.18"/>
+
+  <rect x="110" y="388" width="240" height="52" rx="26" fill="#FFD6DC"/>
+  <text x="230" y="411" text-anchor="middle" font-family="'Poppins', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#252326">ABOUT PHOTO PLACEHOLDER</text>
+  <text x="230" y="427" text-anchor="middle" font-family="'Poppins', Arial, sans-serif" font-size="10" fill="#4E4750">assets/images/about-portrait-placeholder.svg</text>
+</svg>

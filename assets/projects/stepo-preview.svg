@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-labelledby="stepoTitle">
+  <title id="stepoTitle">Stepo Mobile Application Preview Placeholder</title>
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252326"/>
+      <stop offset="100%" stop-color="#3B353D"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="460" rx="24" fill="url(#stBg)"/>
+  <circle cx="110" cy="90" r="110" fill="#FFD6DC" fill-opacity="0.1"/>
+  <circle cx="600" cy="390" r="130" fill="#E99BAA" fill-opacity="0.14"/>
+
+  <!-- Clean neutral wireframe phone frame -->
+  <rect x="255" y="44" width="210" height="372" rx="30" fill="#181619" stroke="#FFD6DC" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="267" y="56" width="186" height="348" rx="22" fill="#2D292F"/>
+  <rect x="332" y="66" width="56" height="6" rx="3" fill="#FFD6DC" fill-opacity="0.35"/>
+
+  <!-- Neutral wireframe blocks -->
+  <text x="360" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#FFD6DC">Stepo</text>
+  <text x="360" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" fill="#FFFFFF" fill-opacity="0.65">Mobile Application</text>
+
+  <rect x="287" y="160" width="146" height="78" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFD6DC" stroke-opacity="0.3" stroke-dasharray="5 5"/>
+  <rect x="287" y="252" width="68" height="64" rx="12" fill="#FFD6DC" fill-opacity="0.16"/>
+  <rect x="365" y="252" width="68" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="287" y="332" width="146" height="36" rx="18" fill="#FFD6DC"/>
+  <text x="360" y="354" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#252326">Editable Preview</text>
+
+  <!-- Label pill -->
+  <rect x="20" y="20" width="218" height="30" rx="15" fill="#FFD6DC"/>
+  <text x="129" y="39" text-anchor="middle" font-family="'Poppins', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#252326">EDITABLE PROJECT PLACEHOLDER</text>
+</svg>

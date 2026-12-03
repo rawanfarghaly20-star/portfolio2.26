@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rawan Farghaly | UI/UX Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Rawan Farghaly, a Junior UI/UX Designer creating intuitive, user-centered digital experiences for mobile apps and websites.">
+  <meta name="keywords" content="Rawan Farghaly, UI/UX Designer, Junior UI/UX Designer, User Experience, User Interface, Portfolio, Figma">
+  <meta name="author" content="Rawan Farghaly">
+  <meta name="theme-color" content="#FFD6DC">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rawan Farghaly | UI/UX Designer">
+  <meta property="og:description" content="Designing intuitive digital experiences that connect people and technology.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon (RF Monogram) -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Playfair Display, Poppins, and Cairo (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Skip to Content for Keyboard Accessibility -->
+  <a class="skip-link" href="#home" data-i18n="a11y.skipLink">Skip to main content</a>
+
+  <!-- Custom Desktop Animated Cursor -->
+  <div class="custom-cursor" id="customCursor" aria-hidden="true">
+    <span class="cursor-dot"></span>
+    <span class="cursor-ring"></span>
+  </div>
+
+  <!-- Animated Preloader -->
+  <div class="preloader" id="preloader" role="status" aria-live="polite">
+    <div class="preloader-inner">
+      <div class="preloader-monogram" aria-hidden="true">RF</div>
+      <p class="preloader-text" data-i18n="preloader.text">Rawan Farghaly | UI/UX Designer</p>
+      <div class="preloader-bar" aria-hidden="true">
+        <span class="preloader-progress"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo" aria-label="Rawan Farghaly Home">
+        <span class="logo-mark" aria-hidden="true">RF</span>
+        <span class="logo-text" data-i18n="brand.name">Rawan Farghaly</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#testimonials" class="nav-link" data-section="testimonials" data-i18n="nav.testimonials">Feedback</a></li>
+        <li><a href="#pricing" class="nav-link" data-section="pricing" data-i18n="nav.pricing">Pricing</a></li>
+        <li><a href="#services" class="nav-link" data-section="services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="langToggle"
+          aria-label="Switch language to Arabic"
+        >
+          <span class="lang-option active" data-lang="en">EN</span>
+          <span class="lang-divider" aria-hidden="true">/</span>
+          <span class="lang-option" data-lang="ar">AR</span>
+        </button>
+
+        <a
+          href="assets/cv/rawanfarghalyui (1).pdf"
+          class="btn btn-nav-cv"
+          id="downloadCvBtn"
+          download="Rawan-Farghaly-CV.pdf"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span data-i18n="nav.downloadCv">Download CV</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-hamburger"
+          id="navHamburger"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <!-- =========================================================
+         1. HOME / HERO SECTION
+    ========================================================== -->
+    <section id="home" class="hero-section section">
+      <!-- Animated Background Shapes -->
+      <div class="bg-shapes" aria-hidden="true">
+        <span class="shape shape-blob-1"></span>
+        <span class="shape shape-blob-2"></span>
+        <span class="shape shape-ring"></span>
+        <span class="shape shape-grid"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge reveal-up">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.level">Junior UI/UX Designer</span>
+          </div>
+
+          <h1 class="hero-title reveal-up" style="--delay: 0.08s">
+            <span class="hero-name" data-i18n="brand.name">Rawan Farghaly</span>
+          </h1>
+
+          <div class="hero-role-row reveal-up" style="--delay: 0.16s">
+            <span class="hero-role-primary" data-i18n="hero.role">UI/UX Designer</span>
+            <span class="role-separator" aria-hidden="true">•</span>
+            <span class="typing-wrapper">
+              <span class="typing-text" id="typingText" aria-live="polite">User-Centered Experiences</span>
+              <span class="typing-caret" aria-hidden="true"></span>
+            </span>
+          </div>
+
+          <p class="hero-tagline reveal-up" style="--delay: 0.24s" data-i18n="hero.tagline">
+            "Designing intuitive digital experiences that connect people and technology."
+          </p>
+
+          <div class="hero-cta-group reveal-up" style="--delay: 0.32s">
+            <a href="#contact" class="btn btn-primary btn-magnetic">
+              <span data-i18n="hero.ctaPrimary">Let's Work Together</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-outline btn-magnetic">
+              <span data-i18n="hero.ctaSecondary">Explore My Work</span>
+            </a>
+          </div>
+
+          <!-- Editorial UI/UX Pillars Strip -->
+          <div class="hero-pillars reveal-up" style="--delay: 0.4s">
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">✦</span>
+              <span data-i18n="hero.pillar1">User-Centered Thinking</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">✦</span>
+              <span data-i18n="hero.pillar2">Wireframes to Prototypes</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">✦</span>
+              <span data-i18n="hero.pillar3">Accessible Interfaces</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-scale" style="--delay: 0.2s">
+          <!-- Subtle 3D-inspired layered frame -->
+          <div class="hero-3d-stage">
+            <div class="hero-backdrop-card" aria-hidden="true"></div>
+            <figure class="hero-photo-frame">
+              <img
+                src="assets/images/Pink UI_UX Designer Branding Portrait.png"
+                alt="Replaceable personal portrait placeholder for Rawan Farghaly"
+                class="hero-photo"
+                width="480"
+                height="580"
+              >
+              <figcaption class="sr-only" data-i18n="hero.photoCaption">
+                Replaceable personal photo placeholder for Rawan Farghaly
+              </figcaption>
+            </figure>
+
+            <!-- Floating Decorative Elements -->
+            <div class="float-card float-card-top" aria-hidden="true">
+              <div class="float-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                  <path d="M2 2l7.586 7.586"/>
+                  <circle cx="11" cy="11" r="2"/>
+                </svg>
+              </div>
+              <div>
+                <span class="float-label" data-i18n="hero.floatFocusLabel">Design Focus</span>
+                <strong class="float-value" data-i18n="hero.floatFocusValue">UI &amp; UX Craft</strong>
+              </div>
+            </div>
+
+            <div class="float-card float-card-bottom" aria-hidden="true">
+              <span class="swatch-row">
+                <i class="swatch" style="background:#FFD6DC"></i>
+                <i class="swatch" style="background:#E99BAA"></i>
+                <i class="swatch" style="background:#252326"></i>
+              </span>
+              <span class="float-mini-text" data-i18n="hero.floatPalette">Human-First Systems</span>
+            </div>
+
+            <div class="shape-3d-sphere" aria-hidden="true"></div>
+            <div class="shape-3d-pill" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text" data-i18n="hero.scroll">Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT SECTION
+    ========================================================== -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal-left">
+            <div class="about-frame">
+              <img
+                src="assets/images/my photo.jpeg"
+                alt="Replaceable about section portrait placeholder for Rawan Farghaly"
+                class="about-photo"
+                loading="lazy"
+                width="460"
+                height="520"
+              >
+              <div class="about-corner-badge">
+                <span class="corner-title" data-i18n="about.badgeTitle">UI/UX Philosophy</span>
+                <span class="corner-sub" data-i18n="about.badgeSub">Empathy • Clarity • Usability</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal-right">
+            <span class="section-eyebrow" data-i18n="about.eyebrow">About Me</span>
+            <h2 class="section-title" data-i18n="about.title">Designing With Empathy, Structure, and Purpose</h2>
+
+            <div class="about-bio">
+              <p data-i18n="about.p1">
+                I am Rawan Farghaly, a Junior UI/UX Designer driven by curiosity about how people think, interact, and feel when using digital products. My focus is on translating real user needs into clear, intuitive, and accessible interfaces.
+              </p>
+              <p data-i18n="about.p2">
+                My journey has been shaped through structured UI/UX design training, hands-on experience as a Junior UI/UX Designer Trainee, early freelance projects, and self-initiated concept work. Each project strengthens my dedication to user research, thoughtful information architecture, and clean visual craft.
+              </p>
+              <p data-i18n="about.p3">
+                I believe great design reduces friction and respects every user. I continuously refine my design thinking, prototyping workflow, and design systems knowledge to grow with every challenge.
+              </p>
+            </div>
+
+            <div class="about-highlights">
+              <div class="highlight-card">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 data-i18n="about.h1Title">User-Centered Approach</h3>
+                  <p data-i18n="about.h1Desc">Every layout and flow starts with understanding real user goals and pain points.</p>
+                </div>
+              </div>
+
+              <div class="highlight-card">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 8v4l3 3"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 data-i18n="about.h2Title">Accessible &amp; Intuitive</h3>
+                  <p data-i18n="about.h2Desc">Clear hierarchy, readable typography, and inclusive interaction patterns.</p>
+                </div>
+              </div>
+
+              <div class="highlight-card">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 data-i18n="about.h3Title">Continuous Growth</h3>
+                  <p data-i18n="about.h3Desc">Committed to ongoing learning through training, feedback, and hands-on practice.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. EDUCATION SECTION
+    ========================================================== -->
+    <section id="education" class="education-section section">
+      <div class="container">
+        <div class="section-header centered reveal-up">
+          <span class="section-eyebrow" data-i18n="education.eyebrow">Academic &amp; Training Background</span>
+          <h2 class="section-title" data-i18n="education.title">Education &amp; Professional Training</h2>
+          <p class="section-subtitle" data-i18n="education.subtitle">
+            Academic foundation in technology paired with dedicated UI/UX design training programs.
+          </p>
+        </div>
+
+        <div class="education-layout">
+          <!-- University Education Column -->
+          <div class="edu-group reveal-up" style="--delay: 0.08s">
+            <div class="edu-group-label">
+              <span class="edu-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </span>
+              <h3 data-i18n="education.uniGroupTitle">University Education</h3>
+            </div>
+
+            <article class="edu-card edu-card-university">
+              <div class="edu-card-top">
+                <span class="edu-badge" data-i18n="education.uniYear">Graduation Year: 2023</span>
+                <span class="edu-grade-pill" data-i18n="education.uniGrade">Overall Grade: Very Good</span>
+              </div>
+              <h4 class="edu-institution" data-i18n="education.uniName">Mansoura University</h4>
+              <p class="edu-faculty" data-i18n="education.uniFaculty">Faculty of Computers and Information Systems</p>
+            </article>
+          </div>
+
+          <!-- Professional Training Column -->
+          <div class="edu-group reveal-up" style="--delay: 0.16s">
+            <div class="edu-group-label">
+              <span class="edu-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </span>
+              <h3 data-i18n="education.trainGroupTitle">Professional Training</h3>
+            </div>
+
+            <div class="training-cards-grid">
+              <article class="edu-card edu-card-training">
+                <span class="training-tag" data-i18n="education.trainingBadge">Professional Training</span>
+                <h4 class="edu-institution" data-i18n="education.fwdTitle">FWD</h4>
+                <p class="edu-training-note" data-i18n="education.trainingFocus">UI/UX Design Training</p>
+              </article>
+
+              <article class="edu-card edu-card-training">
+                <span class="training-tag" data-i18n="education.trainingBadge">Professional Training</span>
+                <h4 class="edu-institution" data-i18n="education.ntiTitle">NTI</h4>
+                <p class="edu-training-note" data-i18n="education.trainingFocus">UI/UX Design Training</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. EXPERIENCE SECTION (Dark Charcoal Contrast Band)
+    ========================================================== -->
+    <section id="experience" class="experience-section section section-dark">
+      <div class="container">
+        <div class="section-header centered reveal-up">
+          <span class="section-eyebrow" data-i18n="experience.eyebrow">Practical Journey</span>
+          <h2 class="section-title" data-i18n="experience.title">Experience</h2>
+          <p class="section-subtitle" data-i18n="experience.subtitle">
+            Hands-on UI/UX practice across structured company training, freelance work, and personal design explorations.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- 1. Company Training -->
+          <article class="exp-card reveal-up" style="--delay: 0.05s">
+            <div class="exp-card-header">
+              <span class="exp-index" aria-hidden="true">01</span>
+              <span class="exp-category" data-i18n="experience.c1Cat">Company Training</span>
+            </div>
+            <h3 class="exp-role" data-i18n="experience.c1Role">Junior UI/UX Designer Trainee</h3>
+            <p class="exp-desc" data-i18n="experience.c1Desc">
+              Structured practical training in a professional work environment focused on applying UI/UX design principles, workflows, and user-centered problem solving.
+            </p>
+            <div class="exp-footer">
+              <span class="exp-pill" data-i18n="experience.c1Pill">UI/UX Design Training</span>
+            </div>
+          </article>
+
+          <!-- 2. Freelance Experience -->
+          <article class="exp-card reveal-up" style="--delay: 0.14s">
+            <div class="exp-card-header">
+              <span class="exp-index" aria-hidden="true">02</span>
+              <span class="exp-category" data-i18n="experience.c2Cat">Freelance Experience</span>
+            </div>
+            <h3 class="exp-role" data-i18n="experience.c2Role">UI/UX Freelance Projects</h3>
+            <p class="exp-desc" data-i18n="experience.c2Desc">
+              Collaborating on freelance UI/UX design projects to craft clean, usable digital interfaces aligned with user and project goals.
+            </p>
+            <div class="exp-footer">
+              <span class="exp-pill" data-i18n="experience.c2Pill">Duration: Less than 6 months</span>
+            </div>
+          </article>
+
+          <!-- 3. Personal Projects -->
+          <article class="exp-card reveal-up" style="--delay: 0.23s">
+            <div class="exp-card-header">
+              <span class="exp-index" aria-hidden="true">03</span>
+              <span class="exp-category" data-i18n="experience.c3Cat">Personal Projects</span>
+            </div>
+            <h3 class="exp-role" data-i18n="experience.c3Role">Independent UI/UX Design Projects</h3>
+            <p class="exp-desc" data-i18n="experience.c3Desc">
+              Independent UI/UX design projects focused on user experience and interface design, exploring real-world user journeys and mobile app concepts.
+            </p>
+            <div class="exp-footer">
+              <span class="exp-pill" data-i18n="experience.c3Pill">UX &amp; UI Exploration</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SKILLS SECTION
+    ========================================================== -->
+    <section id="skills" class="skills-section section">
+      <div class="container">
+        <div class="section-header centered reveal-up">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">Capabilities &amp; Toolkit</span>
+          <h2 class="section-title" data-i18n="skills.title">Skills &amp; Design Tools</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">
+            Core user experience methods, user interface craft, and industry-standard design tools.
+          </p>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Category 1: UX Design -->
+          <div class="skill-category-panel reveal-up" style="--delay: 0.06s">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <circle cx="11" cy="11" r="8"/>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+              </div>
+              <h3 data-i18n="skills.uxTitle">UX Design</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">◎</span>
+                  <span class="skill-name" data-i18n="skills.ux1">User Research</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">◉</span>
+                  <span class="skill-name" data-i18n="skills.ux2">User Personas</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">♡</span>
+                  <span class="skill-name" data-i18n="skills.ux3">Empathy Maps</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">↝</span>
+                  <span class="skill-name" data-i18n="skills.ux4">User Journey Mapping</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">⊞</span>
+                  <span class="skill-name" data-i18n="skills.ux5">Information Architecture</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">✓</span>
+                  <span class="skill-name" data-i18n="skills.ux6">Usability Testing</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: UI Design -->
+          <div class="skill-category-panel reveal-up" style="--delay: 0.14s">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <rect x="3" y="3" width="18" height="18" rx="3"/>
+                  <line x1="3" y1="9" x2="21" y2="9"/>
+                  <line x1="9" y1="21" x2="9" y2="9"/>
+                </svg>
+              </div>
+              <h3 data-i18n="skills.uiTitle">UI Design</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">▭</span>
+                  <span class="skill-name" data-i18n="skills.ui1">Wireframing</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">◈</span>
+                  <span class="skill-name" data-i18n="skills.ui2">Prototyping</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">❖</span>
+                  <span class="skill-name" data-i18n="skills.ui3">Design Systems</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="skill-icon" aria-hidden="true">◫</span>
+                  <span class="skill-name" data-i18n="skills.ui4">Responsive Design</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Design Tools -->
+          <div class="skill-category-panel reveal-up" style="--delay: 0.22s">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                </svg>
+              </div>
+              <h3 data-i18n="skills.toolsTitle">Design Tools</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="tool-badge" aria-hidden="true">Fg</span>
+                  <span class="skill-name">Figma</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="tool-badge" aria-hidden="true">Ps</span>
+                  <span class="skill-name">Adobe Photoshop</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="tool-badge" aria-hidden="true">Ai</span>
+                  <span class="skill-name">Adobe Illustrator</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="tool-badge" aria-hidden="true">Xd</span>
+                  <span class="skill-name">Adobe XD</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="tool-badge" aria-hidden="true">Cv</span>
+                  <span class="skill-name">Canva</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+              <div class="skill-card" data-indicator="active">
+                <div class="skill-top">
+                  <span class="tool-badge" aria-hidden="true">Fj</span>
+                  <span class="skill-name">FigJam</span>
+                </div>
+                <div class="skill-meter" aria-hidden="true"><span class="skill-meter-fill"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PROJECTS SECTION
+    ========================================================== -->
+    <section id="projects" class="projects-section section">
+      <div class="container">
+        <div class="section-header centered reveal-up">
+          <span class="section-eyebrow" data-i18n="projects.eyebrow">Selected Case Studies</span>
+          <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">
+            Concept and mobile design case studies crafted with attention to user journeys and visual clarity.
+          </p>
+        </div>
+
+        <!-- Rendered & localized dynamically by js/projects.js -->
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. FEEDBACK / TESTIMONIALS SECTION (Primary Pink Accent)
+    ========================================================== -->
+    <section id="testimonials" class="testimonials-section section section-pink">
+      <div class="container">
+        <div class="section-header centered reveal-up">
+          <span class="section-eyebrow eyebrow-dark" data-i18n="testimonials.eyebrow">Feedback &amp; Endorsements</span>
+          <h2 class="section-title" data-i18n="testimonials.title">Client &amp; Colleague Feedback</h2>
+          <p class="section-subtitle subtitle-dark" data-i18n="testimonials.subtitle">
+            Editable feedback placeholders prepared for verified client, mentor, or teammate testimonials.
+          </p>
+        </div>
+
+        <div class="testimonial-carousel reveal-up" id="testimonialCarousel" aria-roledescription="carousel" aria-label="Testimonials">
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="carouselTrack">
+              <!-- Testimonial Slot 1 (Editable Placeholder) -->
+              <article class="testimonial-card">
+                <div class="testimonial-top">
+                  <span class="placeholder-tag" data-i18n="testimonials.placeholderBadge">Editable Placeholder</span>
+                  <span class="quote-mark" aria-hidden="true">“</span>
+                </div>
+                <p class="testimonial-text" data-i18n="testimonials.t1Text">
+                  [Editable Placeholder] Add a real testimonial from a client, mentor, or colleague describing collaboration, UX problem-solving, and UI delivery.
+                </p>
+                <div class="testimonial-author">
+                  <img
+                    src="assets/images/avatar-placeholder.svg"
+                    alt="Placeholder avatar for testimonial 1"
+                    class="author-avatar"
+                    loading="lazy"
+                    width="56"
+                    height="56"
+                  >
+                  <div>
+                    <h3 class="author-name" data-i18n="testimonials.t1Name">Client or Colleague Name</h3>
+                    <p class="author-role" data-i18n="testimonials.t1Role">Role / Organization (Editable)</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Testimonial Slot 2 (Editable Placeholder) -->
+              <article class="testimonial-card">
+                <div class="testimonial-top">
+                  <span class="placeholder-tag" data-i18n="testimonials.placeholderBadge">Editable Placeholder</span>
+                  <span class="quote-mark" aria-hidden="true">“</span>
+                </div>
+                <p class="testimonial-text" data-i18n="testimonials.t2Text">
+                  [Editable Placeholder] Reserve this space for authentic feedback highlighting communication, attention to detail, and usability improvements.
+                </p>
+                <div class="testimonial-author">
+                  <img
+                    src="assets/images/avatar-placeholder.svg"
+                    alt="Placeholder avatar for testimonial 2"
+                    class="author-avatar"
+                    loading="lazy"
+                    width="56"
+                    height="56"
+                  >
+                  <div>
+                    <h3 class="author-name" data-i18n="testimonials.t2Name">Mentor or Lead Name</h3>
+                    <p class="author-role" data-i18n="testimonials.t2Role">Position / Team (Editable)</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Testimonial Slot 3 (Editable Placeholder) -->
+              <article class="testimonial-card">
+                <div class="testimonial-top">
+                  <span class="placeholder-tag" data-i18n="testimonials.placeholderBadge">Editable Placeholder</span>
+                  <span class="quote-mark" aria-hidden="true">“</span>
+                </div>
+                <p class="testimonial-text" data-i18n="testimonials.t3Text">
+                  [Editable Placeholder] Future freelance or project partner endorsement can be inserted here once shared and approved.
+                </p>
+                <div class="testimonial-author">
+                  <img
+                    src="assets/images/avatar-placeholder.svg"
+                    alt="Placeholder avatar for testimonial 3"
+                    class="author-avatar"
+                    loading="lazy"
+                    width="56"
+                    height="56"
+                  >
+                  <div>
+                    <h3 class="author-name" data-i18n="testimonials.t3Name">Project Partner Name</h3>
+                    <p class="author-role" data-i18n="testimonials.t3Role">Title / Company (Editable)</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="carouselPrev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Select testimonial slide"></div>
+            <button type="button" class="carousel-btn" id="carouselNext" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. PRICING SECTION
+    ========================================================== -->
+    <section id="pricing" class="pricing-section section">
+      <div class="container">
+        <div class="section-header centered reveal-up">
+          <span class="section-eyebrow" data-i18n="pricing.eyebrow">Flexible Packages</span>
+          <h2 class="section-title" data-i18n="pricing.title">Pricing Packages</h2>
+          <p class="section-subtitle" data-i18n="pricing.subtitle">
+            Tailored collaboration tiers depending on scope, timeline, and design deliverables.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Basic -->
+          <article class="pricing-card reveal-up" style="--delay: 0.06s">
+            <div class="pricing-head">
+              <h3 class="pricing-name" data-i18n="pricing.basicName">Basic</h3>
+              <p class="pricing-desc" data-i18n="pricing.basicDesc">For small design projects.</p>
+              <div class="pricing-price" data-i18n="pricing.contactForPricing">Contact for Pricing</div>
+            </div>
+            <ul class="pricing-deliverables">
+              <li data-i18n="pricing.basicD1">Editable deliverable: Focused screen or landing page UI</li>
+              <li data-i18n="pricing.basicD2">Editable deliverable: Wireframe structure &amp; layout</li>
+              <li data-i18n="pricing.basicD3">Editable deliverable: Responsive visual adaptations</li>
+              <li data-i18n="pricing.basicD4">Editable deliverable: Organized Figma source file</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-cta" data-package="Basic Package">
+              <span data-i18n="pricing.cta">Contact</span>
+            </a>
+          </article>
+
+          <!-- Standard -->
+          <article class="pricing-card pricing-card-featured reveal-up" style="--delay: 0.14s">
+            <div class="pricing-head">
+              <span class="featured-pill" data-i18n="pricing.popularTag">Recommended Scope</span>
+              <h3 class="pricing-name" data-i18n="pricing.stdName">Standard</h3>
+              <p class="pricing-desc" data-i18n="pricing.stdDesc">For more comprehensive design needs.</p>
+              <div class="pricing-price" data-i18n="pricing.contactForPricing">Contact for Pricing</div>
+            </div>
+            <ul class="pricing-deliverables">
+              <li data-i18n="pricing.stdD1">Editable deliverable: User flow &amp; information architecture</li>
+              <li data-i18n="pricing.stdD2">Editable deliverable: Multi-screen web or mobile UI design</li>
+              <li data-i18n="pricing.stdD3">Editable deliverable: Interactive clickable prototype</li>
+              <li data-i18n="pricing.stdD4">Editable deliverable: Core UI style guide &amp; components</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary pricing-cta" data-package="Standard Package">
+              <span data-i18n="pricing.cta">Contact</span>
+            </a>
+          </article>
+
+          <!-- Premium -->
+          <article class="pricing-card reveal-up" style="--delay: 0.22s">
+            <div class="pricing-head">
+              <h3 class="pricing-name" data-i18n="pricing.premName">Premium</h3>
+              <p class="pricing-desc" data-i18n="pricing.premDesc">For complete UI/UX solutions.</p>
+              <div class="pricing-price" data-i18n="pricing.contactForPricing">Contact for Pricing</div>
+            </div>
+            <ul class="pricing-deliverables">
+              <li data-i18n="pricing.premD1">Editable deliverable: UX research, personas &amp; journey mapping</li>
+              <li data-i18n="pricing.premD2">Editable deliverable: End-to-end wireframing &amp; usability testing</li>
+              <li data-i18n="pricing.premD3">Editable deliverable: Full responsive UI &amp; interactive prototype</li>
+              <li data-i18n="pricing.premD4">Editable deliverable: Scalable design system &amp; handoff assets</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-cta" data-package="Premium Package">
+              <span data-i18n="pricing.cta">Contact</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. SERVICES SECTION (8 Services)
+    ========================================================== -->
+    <section id="services" class="services-section section section-blush-strong">
+      <div class="container">
+        <div class="section-header centered reveal-up">
+          <span class="section-eyebrow" data-i18n="services.eyebrow">What I Offer</span>
+          <h2 class="section-title" data-i18n="services.title">Design Services</h2>
+          <p class="section-subtitle" data-i18n="services.subtitle">
+            Dedicated UI/UX solutions tailored to turn ideas into clear, engaging digital products.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1 -->
+          <article class="service-card reveal-up" style="--delay: 0.04s">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="24" height="24">
+                <rect x="7" y="2" width="10" height="20" rx="2.5"/>
+                <line x1="12" y1="18" x2="12.01" y2="18"/>
+              </svg>
+            </div>
+            <h3 data-i18n="services.s1Title">Mobile App UI Design</h3>
+            <p data-i18n="services.s1Desc">Clean, intuitive mobile interfaces designed for seamless touch interactions on iOS and Android.</p>
+          </article>
+
+          <!-- 2 -->
+          <article class="service-card reveal-up" style="--delay: 0.08s">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="24" height="24">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 data-i18n="services.s2Title">Website UI Design</h3>
+            <p data-i18n="services.s2Desc">Visually balanced web interfaces with clear hierarchy, modern typography, and strong usability.</p>
+          </article>
+
+          <!-- 3 -->
+          <article class="service-card reveal-up" style="--delay: 0.12s">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="24" height="24">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </div>
+            <h3 data-i18n="services.s3Title">UX Research</h3>
+            <p data-i18n="services.s3Desc">Exploring user behaviors, personas, and journeys to ground design decisions in real insights.</p>
+          </article>
+
+          <!-- 4 -->
+          <article class="service-card reveal-up" style="--delay: 0.16s">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="24" height="24">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+                <path d="M6.5 10v7.5H14"/>
+              </svg>
+            </div>
+            <h3 data-i18n="services.s4Title">Wireframing &amp; Prototyping</h3>
+            <p data-i18n="services.s4Desc">Translating concepts into structured low-to-high fidelity flows and interactive prototypes.</p>
+          </article>
+
+          <!-- 5 -->
+          <article class="service-card reveal-up" style="--delay: 0.2s">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="24" height="24">
+                <rect x="2" y="4" width="14" height="12" rx="2"/>
+                <rect x="15" y="9" width="7" height="11" rx="1.5"/>
+              </svg>
+            </div>
+            <h3 data-i18n="services.s5Title">Responsive Web Design</h3>
+            <p data-i18n="services.s5Desc">Consistent, adaptive layouts engineered to look and work smoothly across desktop, tablet, and mobile.</p>
+          </article>
+
+          <!-- 6 -->
+          <article class="service-card reveal-up" style="--delay: 0.24s">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="24" height="24">
+                <path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/>
+                <path d="M7 10h6M7 14h10"/>
+              </svg>
+            </div>
+            <h3 data-i18n="services.s6Title">Landing Page Design</h3>
+            <p data-i18n="services.s6Desc">Focused landing pages structured to communicate value clearly and guide visitors toward action.</p>
+          </article>
+
+          <!-- 7 -->
+          <article class="service-card reveal-up" style="--delay: 0.28s">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="24" height="24">
+                <polyline points="23 4 23 10 17 10"/>
+                <polyline points="1 20 1 14 7 14"/>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+              </svg>
+            </div>
+            <h3 data-i18n="services.s7Title">Redesigning Existing Interfaces</h3>
+            <p data-i18n="services.s7Desc">Refreshing outdated screens to improve visual appeal, navigation clarity, and overall usability.</p>
+          </article>
+
+          <!-- 8 -->
+          <article class="service-card reveal-up" style="--delay: 0.32s">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="24" height="24">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 17 12 22 22 17"/>
+                <polyline points="2 12 12 17 22 12"/>
+              </svg>
+            </div>
+            <h3 data-i18n="services.s8Title">Design Systems</h3>
+            <p data-i18n="services.s8Desc">Reusable color tokens, typography rules, and UI component libraries for consistent product scaling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. GET IN TOUCH / CONTACT SECTION
+    ========================================================== -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="section-header centered reveal-up">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">Let's Connect</span>
+          <h2 class="section-title" data-i18n="contact.title">Get in Touch</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            Have a UI/UX project, collaboration idea, or internship opportunity? I would love to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Contact Info -->
+          <aside class="contact-info-card reveal-left">
+            <span class="contact-badge" data-i18n="contact.infoBadge">Direct Channels</span>
+            <h3 data-i18n="contact.infoHeading">Start a Conversation</h3>
+            <p class="contact-info-desc" data-i18n="contact.infoDesc">
+              Reach out directly by email or connect through LinkedIn and Behance to explore design collaborations.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:rawanfarghaly20@gmail.com" class="contact-link-item">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="link-label" data-i18n="contact.emailLabel">Email</span>
+                  <strong class="link-value">rawanfarghaly20@gmail.com</strong>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/rawanfarghaly/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="link-label" data-i18n="contact.linkedinLabel">LinkedIn</span>
+                  <strong class="link-value">linkedin.com/in/rawanfarghaly</strong>
+                </div>
+              </a>
+
+              <a href="https://www.behance.net/rawanfarghaly" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20">
+                    <path d="M3 7h5.5a3 3 0 0 1 0 6H3V7z"/>
+                    <path d="M3 13h6a3.5 3.5 0 0 1 0 7H3v-7z"/>
+                    <path d="M14.5 13.5H21a3.25 3.25 0 0 0-6.5 0c0 2 1.4 3.5 3.5 3.5 1.3 0 2.3-.5 2.8-1.3"/>
+                    <line x1="15" y1="8.5" x2="20" y2="8.5"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="link-label" data-i18n="contact.behanceLabel">Behance</span>
+                  <strong class="link-value">behance.net/rawanfarghaly</strong>
+                </div>
+              </a>
+            </div>
+
+            <div class="contact-decor-circle" aria-hidden="true"></div>
+          </aside>
+
+          <!-- Right Column: Contact Form -->
+          <div class="contact-form-card reveal-right">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName" data-i18n="contact.nameLabel">Full Name</label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    autocomplete="name"
+                    required
+                    placeholder="Enter your full name"
+                    data-i18n-placeholder="contact.namePlaceholder"
+                  >
+                  <span class="field-error" id="fullNameError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="emailAddress" data-i18n="contact.emailFieldLabel">Email Address</label>
+                  <input
+                    type="email"
+                    id="emailAddress"
+                    name="emailAddress"
+                    autocomplete="email"
+                    required
+                    placeholder="you@example.com"
+                    data-i18n-placeholder="contact.emailPlaceholder"
+                  >
+                  <span class="field-error" id="emailAddressError" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" data-i18n="contact.subjectLabel">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  placeholder="Project inquiry or collaboration"
+                  data-i18n-placeholder="contact.subjectPlaceholder"
+                >
+                <span class="field-error" id="subjectError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message" data-i18n="contact.messageLabel">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Tell me about your project, goals, and timeline..."
+                  data-i18n-placeholder="contact.messagePlaceholder"
+                ></textarea>
+                <span class="field-error" id="messageError" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-magnetic" id="submitBtn">
+                  <span data-i18n="contact.submitBtn">Submit Message</span>
+                  <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"/>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="footer-pink-accent" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="logo-mark" aria-hidden="true">RF</span>
+          <span class="footer-name" data-i18n="brand.name">Rawan Farghaly</span>
+        </a>
+        <p class="footer-closing" data-i18n="footer.closing">
+          Designing intuitive, user-centered digital experiences with clarity, empathy, and care.
+        </p>
+      </div>
+
+      <div class="footer-nav-col">
+        <h3 class="footer-heading" data-i18n="footer.navTitle">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-connect-col">
+        <h3 class="footer-heading" data-i18n="footer.connectTitle">Connect</h3>
+        <ul class="footer-socials">
+          <li>
+            <a href="mailto:rawanfarghaly20@gmail.com">
+              <span data-i18n="contact.emailLabel">Email</span>: rawanfarghaly20@gmail.com
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/rawanfarghaly/" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://www.behance.net/rawanfarghaly" target="_blank" rel="noopener noreferrer">
+              Behance
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright" data-i18n="footer.copyright">
+        © <span id="currentYear">2026</span> Rawan Farghaly. All rights reserved.
+      </p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <span data-i18n="footer.backToTop">Back to Top</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for CV Download / Action Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Modular JavaScript (ES6+) -->
+  <script src="js/language.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

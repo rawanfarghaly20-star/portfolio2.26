@@ -42,23 +42,27 @@
       // Placeholder URL: replace with the specific Stepo case study URL when available
       projectUrl: 'https://www.behance.net/rawanfarghaly',
       tools: ['Figma (Editable)', 'UI/UX Tools (Editable)'],
+
       en: {
         title: 'Stepo',
         category: 'Mobile Application',
-        tagline: '[Editable Placeholder] Project Tagline',
+        tagline: 'Small Steps. Better Focus. Brighter Futures.',
         description:
-          '[Editable Placeholder] Detailed project overview, problem statement, UX process, and final UI highlights for Stepo will be added here once provided.',
-        imageAlt: 'Stepo mobile application editable preview placeholder'
+          'Stepo is a mobile application designed to support children who experience attention difficulties and help their parents manage everyday learning challenges. The app provides an engaging environment where children can organize school tasks, complete homework, and improve their focus through interactive activities. It also helps parents monitor their children’s progress and find practical ways to support their learning journey. Designed using Figma and FigJam, the project focuses on creating a user-friendly experience for both children and parents.',
+        imageAlt: 'Stepo mobile application design preview'
       },
       ar: {
         title: 'Stepo',
         category: 'تطبيق هاتف محمول',
-        tagline: '[نص قابل للتعديل] الشعار المختصر للمشروع',
+        tagline: 'خطوات صغيرة، تركيز أفضل، ومستقبل أكثر إشراقًا.',
         description:
-          '[نص قابل للتعديل] سيتم إضافة الوصف التفصيلي لمشروع Stepo وتحديات تجربة المستخدم ومراحل التصميم والواجهات النهائية هنا فور توفر التفاصيل.',
-        imageAlt: 'معاينة قابلة للتعديل لتطبيق Stepo'
-      }
+          'Stepo هو تطبيق يساعد الأطفال الذين يواجهون صعوبات في الانتباه والتركيز، ويدعم أولياء أمورهم في التعامل مع التحديات التعليمية اليومية. يوفر التطبيق بيئة تفاعلية تساعد الأطفال على تنظيم مهامهم المدرسية وإنجاز واجباتهم وتحسين قدرتهم على التركيز من خلال أنشطة تفاعلية. كما يساعد أولياء الأمور على متابعة تقدم أطفالهم واكتشاف طرق عملية لدعم رحلتهم التعليمية. تم تصميم المشروع باستخدام Figma وFigJam مع التركيز على تقديم تجربة سهلة ومناسبة للأطفال وأولياء الأمور.',
+        imageAlt: 'معاينة تصميم تطبيق Stepo'
+      },
+
+      imageAlt: 'معاينة قابلة للتعديل لتطبيق Stepo'
     }
+
   ];
 
   function createProjectCard(project, lang, dict) {

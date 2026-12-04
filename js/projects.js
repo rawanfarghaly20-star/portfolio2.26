@@ -41,7 +41,7 @@
       image: 'assets/images/Stepo — Portfolio cover.png',
       // Placeholder URL: replace with the specific Stepo case study URL when available
       projectUrl: 'https://www.behance.net/rawanfarghaly',
-      tools: ['Figma (Editable)', 'UI/UX Tools (Editable)'],
+      tools: ['Figma ', 'FigJam'],
 
       en: {
         title: 'Stepo',
